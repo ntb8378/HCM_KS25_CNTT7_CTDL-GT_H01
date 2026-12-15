@@ -5,7 +5,7 @@
 - **Lớp:** CNTT7
 - **Link repository:** https://github.com/ntb8378/HCM_KS25_CNTT7_CTDL-GT_H01
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):** ChatGPT
-- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
+- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:** https://chatgpt.com/share/6b20ac5f-a190-83ec-a647-42f5467961e0
 
 
 ## 4.6. Ô tô rời hàng chờ
